@@ -1,0 +1,12 @@
+First step is set **-s/--shape** argument. This argument is necessary to know with calculation this tool must take to create the appropriate output file. Use **--shapelist** argument to know what you can create.
+
+Second step is set **-g/--geometry** argument. This argument has different folding for different figures.
+
+For _cylinder_, _triangular_:
+> --geometry HEIGHT
+
+For _rectangular_:
+> --geometry LENGTHxWIDTHxHEIGHT
+
+***
+***
