@@ -8,5 +8,14 @@ For _cylinder_, _triangular_:
 For _rectangular_:
 > --geometry LENGTHxWIDTHxHEIGHT
 
+For _hexagonal_:
+> --geometry HEIGHT
+
+For _trapezoid_:
+> --geometry WIDTH
+
+For _pyramid_:
+> --geometry LOWER-BASE-SIZE
+
 ***
 ***
