@@ -12,7 +12,7 @@ For _hexagonal_:
 > --geometry HEIGHT
 
 For _trapezoid_:
-> --geometry WIDTH
+> --geometry WIDTH  [--kind perpendicular|oblique perpendicular|oblique]
 
 For _pyramid_:
 > --geometry LOWER-BASE-SIZE
