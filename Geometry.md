@@ -11,11 +11,15 @@ For _rectangular_:
 For _hexagonal_:
 > --geometry HEIGHT
 
+For _pyramid_:
+> --geometry LOWER-BASE-SIZE
+
 For _trapezoid_:
 > --geometry WIDTH  [--kind perpendicular|oblique perpendicular|oblique]
 
-For _pyramid_:
-> --geometry LOWER-BASE-SIZE
+For _sphereoid_, _tent_:
+> --geometry HEIGHTxWIDTHxLENGTH  [--kind full|none|right|left  full|none|right|left]
+
 
 ***
 ***
